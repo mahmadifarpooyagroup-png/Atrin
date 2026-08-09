@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Mvc;
 using Atrin.Application.Common.Models;
 using Atrin.Application.Features.Auth;
 using MediatR;
+using Atrin.Api.Middleware;
 
 namespace Atrin.Api.Controllers;
 
